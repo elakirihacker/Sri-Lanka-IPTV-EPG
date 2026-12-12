@@ -1,6 +1,6 @@
 # 📺 DialogTv EPG Feeds
 
-> **Last Synced**: `2026-12-12 07:56:56 UTC`  
+> **Last Synced**: `2026-12-12 23:37:08 UTC`  
 > **Date**: `2026-12-12` | **Channels**: `138` | **Programmes**: `21437`
 
 ## ⚡ Quick Links
